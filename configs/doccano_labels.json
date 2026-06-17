@@ -1,0 +1,248 @@
+[
+    {
+        "text": "MUTATION",
+        "background_color": "#E74C3C",
+        "text_color": "#ffffff",
+        "suffix_key": "a"
+    },
+    {
+        "text": "IAV_SUBTYPE",
+        "background_color": "#8E44AD",
+        "text_color": "#ffffff",
+        "suffix_key": "b"
+    },
+    {
+        "text": "IAV_PROTEIN",
+        "background_color": "#2980B9",
+        "text_color": "#ffffff",
+        "suffix_key": "c"
+    },
+    {
+        "text": "GLYCAN",
+        "background_color": "#27AE60",
+        "text_color": "#ffffff",
+        "suffix_key": "d"
+    },
+    {
+        "text": "GLYCAN_CHAIN",
+        "background_color": "#1ABC9C",
+        "text_color": "#ffffff",
+        "suffix_key": "e"
+    },
+    {
+        "text": "AMINO_ACID",
+        "background_color": "#F39C12",
+        "text_color": "#ffffff",
+        "suffix_key": "f"
+    },
+    {
+        "text": "HOST",
+        "background_color": "#D35400",
+        "text_color": "#ffffff",
+        "suffix_key": "g"
+    },
+    {
+        "text": "VIRUS",
+        "background_color": "#C0392B",
+        "text_color": "#ffffff",
+        "suffix_key": "h"
+    },
+    {
+        "text": "DRUG",
+        "background_color": "#7F8C8D",
+        "text_color": "#ffffff",
+        "suffix_key": "i"
+    },
+    {
+        "text": "RECEPTOR",
+        "background_color": "#16A085",
+        "text_color": "#ffffff",
+        "suffix_key": "j"
+    },
+    {
+        "text": "GLYCOSIDIC_LINKAGE",
+        "background_color": "#F1C40F",
+        "text_color": "#000000",
+        "suffix_key": "k"
+    },
+    {
+        "text": "sialic acid",
+        "suffix_key": "l",
+        "background_color": "#D98E0C",
+        "text_color": "#AF2F99"
+    },
+    {
+        "text": "α2,3-linked",
+        "suffix_key": "m",
+        "background_color": "#BF40FE",
+        "text_color": "#A86B18"
+    },
+    {
+        "text": "α2,6-linked",
+        "suffix_key": "n",
+        "background_color": "#27B958",
+        "text_color": "#14DC27"
+    },
+    {
+        "text": "hemagglutinin",
+        "suffix_key": "o",
+        "background_color": "#FA7318",
+        "text_color": "#3397AB"
+    },
+    {
+        "text": "neuraminidase",
+        "suffix_key": "p",
+        "background_color": "#4DE93C",
+        "text_color": "#C85BC4"
+    },
+    {
+        "text": "receptor binding",
+        "suffix_key": "q",
+        "background_color": "#89A73F",
+        "text_color": "#56BD30"
+    },
+    {
+        "text": "receptor binding site",
+        "suffix_key": "r",
+        "background_color": "#C8C16C",
+        "text_color": "#F9A28E"
+    },
+    {
+        "text": "binding specificity",
+        "suffix_key": "s",
+        "background_color": "#E4BE31",
+        "text_color": "#FD5F5D"
+    },
+    {
+        "text": "host tropism",
+        "suffix_key": "t",
+        "background_color": "#6B5821",
+        "text_color": "#294656"
+    },
+    {
+        "text": "pandemic",
+        "suffix_key": "u",
+        "background_color": "#E31E23",
+        "text_color": "#BAE9A7"
+    },
+    {
+        "text": "zoonotic",
+        "suffix_key": "v",
+        "background_color": "#BEA04D",
+        "text_color": "#E9DCD3"
+    },
+    {
+        "text": "glycoprotein",
+        "suffix_key": "w",
+        "background_color": "#2542DA",
+        "text_color": "#A9B3F2"
+    },
+    {
+        "text": "N-glycosylation site",
+        "suffix_key": "x",
+        "background_color": "#7FDA2D",
+        "text_color": "#672820"
+    },
+    {
+        "text": "O-glycosylation",
+        "suffix_key": "y",
+        "background_color": "#129AEE",
+        "text_color": "#CC19B1"
+    },
+    {
+        "text": "sialylation",
+        "suffix_key": "z",
+        "background_color": "#5438BC",
+        "text_color": "#CBF62A"
+    },
+    {
+        "text": "fucosylation",
+        "suffix_key": "0",
+        "background_color": "#9F8383",
+        "text_color": "#011A5C"
+    },
+    {
+        "text": "glycan shield",
+        "suffix_key": "1",
+        "background_color": "#A2C480",
+        "text_color": "#7E255D"
+    },
+    {
+        "text": "antigen",
+        "suffix_key": "2",
+        "background_color": "#59C78F",
+        "text_color": "#192507"
+    },
+    {
+        "text": "antigenic drift",
+        "suffix_key": "3",
+        "background_color": "#04DC9B",
+        "text_color": "#240593"
+    },
+    {
+        "text": "antigenic shift",
+        "suffix_key": "4",
+        "background_color": "#CC96A8",
+        "text_color": "#240123"
+    },
+    {
+        "text": "virulence",
+        "suffix_key": "5",
+        "background_color": "#F80225",
+        "text_color": "#21238E"
+    },
+    {
+        "text": "pathogenicity",
+        "suffix_key": "6",
+        "background_color": "#1E2EC6",
+        "text_color": "#6E0023"
+    },
+    {
+        "text": "transmissibility",
+        "suffix_key": "7",
+        "background_color": "#CE9401",
+        "text_color": "#61C2A1"
+    },
+    {
+        "text": "oseltamivir resistance",
+        "suffix_key": "8",
+        "background_color": "#8AB3AA",
+        "text_color": "#C21AA0"
+    },
+    {
+        "text": "drug resistance",
+        "suffix_key": "9",
+        "background_color": "#E85B89",
+        "text_color": "#D5AE32"
+    },
+    {
+        "text": "cross-reactivity",
+        "suffix_key": "aa",
+        "background_color": "#2D32FF",
+        "text_color": "#24EED0"
+    },
+    {
+        "text": "neutralization",
+        "suffix_key": "ab",
+        "background_color": "#1C687C",
+        "text_color": "#4F1AC3"
+    },
+    {
+        "text": "antibody",
+        "suffix_key": "ac",
+        "background_color": "#4F88F2",
+        "text_color": "#15B398"
+    },
+    {
+        "text": "vaccine",
+        "suffix_key": "ad",
+        "background_color": "#3118A4",
+        "text_color": "#7C448A"
+    },
+    {
+        "text": "reassortant",
+        "suffix_key": "ae",
+        "background_color": "#EB96C6",
+        "text_color": "#542C13"
+    }
+]

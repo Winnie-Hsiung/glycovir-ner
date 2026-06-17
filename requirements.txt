@@ -1,0 +1,15 @@
+# Core requirements
+torch>=2.0
+scikit-learn>=1.3
+seqeval>=1.2
+requests>=2.31
+
+# Optional — needed for Excel export (BiLSTM_model_in_journal_annotation.py)
+# openpyxl>=3.1
+# pandas>=2.0
+
+# Optional — needed for PDF parsing (Parse_article_abstract_and_full_text.py)
+# pdfplumber>=0.9
+
+# Optional — needed for richer PubMed access
+# biopython>=1.81

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb
+
+# Model checkpoints (large binaries — store with Git LFS if needed)
+results/models/*.pt
+results/models/*.pth
+
+# Raw data and exports (may contain unpublished research data)
+data/raw_text/
+data/doccano_export*.jsonl
+
+# Output files
+results/reports/
+results/journal_annotations/
+results/jsonl_annotations/
+
+# PDFs
+data/pdfs/
+
+# Logs
+*.log
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

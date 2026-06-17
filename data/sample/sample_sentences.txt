@@ -1,0 +1,5 @@
+The hemagglutinin of H1N1 influenza A virus preferentially binds alpha2-6-linked sialic acid receptors in the human upper respiratory tract.
+Mutation K627E in PB2 is a key determinant of avian influenza virus adaptation to mammalian hosts.
+Oseltamivir-resistant H3N2 strains carrying H275Y have been isolated from human patients.
+The NA of H5N1 showed high affinity for Neu5Ac in a glycan binding assay.
+GlcNAc and GalNAc are common N-acetylated amino sugars found on influenza glycoproteins.
