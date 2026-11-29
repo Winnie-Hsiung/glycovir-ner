@@ -436,3 +436,11 @@ glycovir-ner/
 This pipeline was developed for the GlycoVir project — a knowledge base linking influenza A virus glycobiology to host specificity and antiviral drug resistance.
 
 Annotation tool: [Doccano](https://github.com/doccano/doccano)
+
+---
+
+## Author & Copyright
+
+Created by **Shih-Yi Winnie Hsiung**.
+
+Copyright (c) 2026 Shih-Yi Winnie Hsiung. Released under the [MIT License](LICENSE).
