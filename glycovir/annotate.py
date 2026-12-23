@@ -42,8 +42,9 @@ from pathlib import Path
 import torch
 import torch.nn as nn
 
-# ── reuse model classes from train.py ────────────────────────────────
+# ── reuse model classes & glycan-aware tokeniser ─────────────────────
 from glycovir.train import BiLSTM_CRF, load_conll   # noqa: F401  (load_conll exported for convenience)
+from glycovir.label_keywords import tokenise_with_spans
 
 
 # ══════════════════════════════════════════════════════════════════════
@@ -81,7 +82,7 @@ LABEL_COLOURS: dict[str, tuple[str, str]] = {
 }
 
 _DEVICE      = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-_MAX_WORD_LEN = 30
+_MAX_WORD_LEN = 64
 _ENTREZ_BASE  = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 _HEADERS      = {"User-Agent": "GlycoVirAnnotator/1.0 (academic; contact author)"}
 
@@ -123,8 +124,8 @@ def load_model(checkpoint_path: str):
 # ══════════════════════════════════════════════════════════════════════
 
 def tokenise(sentence: str) -> list[str]:
-    tokens = re.findall(r"[A-Za-z0-9\-αβΔ]+(?:'s)?|[.,;:!?()\"']", sentence)
-    return [t for t in tokens if t.strip()]
+    """Glycan-aware tokeniser preserving intact IUPAC/CFG glycan chains."""
+    return [tok for tok, _, _ in tokenise_with_spans(sentence)]
 
 
 def _encode(tokens: list[str], word2idx: dict, char2idx: dict):

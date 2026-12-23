@@ -62,7 +62,7 @@ DEFAULTS = dict(
     char_out    = 50,
     hidden_dim  = 256,
     dropout     = 0.5,
-    max_word_len= 30,
+    max_word_len= 64,
 )
 
 
@@ -248,7 +248,8 @@ class NERDataset(Dataset):
         sentence = self.sentences[idx]
         word_ids = [self.word2idx.get(w.lower(), 1) for w, _ in sentence]
         char_ids = [[self.char2idx.get(c, 1) for c in w[:self.max_word_len]] for w, _ in sentence]
-        tag_ids  = [self.tag2idx[t] for _, t in sentence]
+        o_idx    = self.tag2idx.get("O", 0)
+        tag_ids  = [self.tag2idx.get(t, o_idx) for _, t in sentence]
         return word_ids, char_ids, tag_ids
 
 
@@ -472,6 +473,7 @@ def run_training(
                 "epoch": epoch, "model_state": model.state_dict(),
                 "word2idx": word2idx, "char2idx": char2idx,
                 "tag2idx": tag2idx, "idx2tag": idx2tag, "best_f1": best_f1,
+                "max_word_len": max_word_len,
             }, model_path)
             dev_report_path.write_text(dev_report, "utf-8")
 

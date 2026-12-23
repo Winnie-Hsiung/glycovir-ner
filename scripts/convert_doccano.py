@@ -18,8 +18,12 @@ Supported Doccano export formats
 """
 
 import json
+import sys
 import argparse
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from glycovir.label_keywords import tokenise_with_spans
 
 
 def _extract_spans(record: dict) -> list[tuple[int, int, str]]:
@@ -68,21 +72,27 @@ def convert(jsonl_path: str, conll_path: str, preview: int = 3) -> None:
             spans = _extract_spans(record)
             total += 1
 
-            # Tokenise on whitespace and build char→token map
-            tokens        = text.split()
-            bio_tags      = ["O"] * len(tokens)
-            char_idx      = 0
-            token_char_map= []
-
-            for tok in tokens:
-                token_char_map.append((char_idx, char_idx + len(tok)))
-                char_idx += len(tok) + 1
+            # Glycan-aware tokeniser so entities touching parentheses/punctuation
+            # (e.g. "(Neu5Acα2-3Galβ1-4GlcNAc).") are preserved accurately.
+            tok_spans      = tokenise_with_spans(text)
+            tokens         = [t for t, _, _ in tok_spans]
+            bio_tags       = ["O"] * len(tokens)
 
             for start, end, label in spans:
-                label_counts[label] = label_counts.get(label, 0) + 1
-                for i, (ts, te) in enumerate(token_char_map):
-                    if ts >= start and te <= end:
-                        bio_tags[i] = ("B-" if ts == start else "I-") + label
+                matched_indices = [
+                    i for i, (_, ts, te) in enumerate(tok_spans)
+                    if ts >= start and te <= end
+                ]
+                if not matched_indices:
+                    # Fallback: partial overlap for single-token boundaries
+                    matched_indices = [
+                        i for i, (_, ts, te) in enumerate(tok_spans)
+                        if ts < end and te > start and (min(te, end) - max(ts, start)) / max(te - ts, 1) >= 0.5
+                    ]
+                if matched_indices:
+                    label_counts[label] = label_counts.get(label, 0) + 1
+                    for k, idx in enumerate(matched_indices):
+                        bio_tags[idx] = ("B-" if k == 0 else "I-") + label
 
             for tok, tag in zip(tokens, bio_tags):
                 fout.write(f"{tok} {tag}\n")
