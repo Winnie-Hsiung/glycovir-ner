@@ -1,6 +1,6 @@
 # GlycoVir NER
 
-DOI: 10.5281/zenodo.25551418
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25551418.svg)](https://doi.org/10.5281/zenodo.25551418)
 
 
 **Named-entity recognition for influenza A virus glycobiology literature**
