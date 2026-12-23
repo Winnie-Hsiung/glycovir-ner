@@ -1,5 +1,8 @@
 # GlycoVir NER
 
+DOI: 10.5281/zenodo.25551418
+
+
 **Named-entity recognition for influenza A virus glycobiology literature**
 
 A BiLSTM-CRF pipeline that identifies glycans, mutations, IAV proteins, hosts, drugs, and related entities in biomedical text. The workflow covers raw text → Doccano annotation → model training → automated journal annotation.
